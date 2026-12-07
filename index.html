@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#FAF8F5" id="metaThemeColor" />
+  <meta name="description" content="تطبيق ويب تقدمي تفاعلي هادئ لتعلم علوم الآلة: أصول الفقه، القواعد الفقهية ومقاصد الشريعة، وعلوم اللغة العربية على منهج أهل السنة والجماعة." />
+  <title>علوم الآلة وأصول الفهم الشرعي | Ulum al-Alah Studio</title>
+
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="./icons/icon-512.png" />
+  <link rel="apple-touch-icon" sizes="152x152" href="./icons/icon-152.png" />
+  <link rel="apple-touch-icon" sizes="192x192" href="./icons/icon-192.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/styles.css?v=1.0.1" />
+</head>
+<body>
+  <!-- Large Curved Islamic Header (Matching Sibling Studio Apps: Ornate Pattern + Banner Logo + Single Settings Button) -->
+  <header class="islamic-header">
+    <div class="container header-inner">
+      <a href="#overview" class="brand" data-view="overview" aria-label="الرئيسية - علوم الآلة وأصول الفهم الشرعي">
+        <img src="./icons/header-logo.png?v=1.0.0" alt="علوم الآلة — أصول الفقه والقواعد واللغة" class="brand-banner-logo" width="647" height="247" />
+        <h1 class="sr-only">علوم الآلة وأصول الفهم الشرعي</h1>
+      </a>
+
+      <div class="header-actions">
+        <button type="button" class="header-gold-btn settings-trigger" id="openSettingsBtn" aria-label="الإعدادات والمظهر وتثبيت التطبيق" title="الإعدادات ودليل الاستخدام">
+          <span aria-hidden="true">⚙️</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container app-main" id="appMain">
+    <!-- Loading State -->
+    <div id="loadingState" class="loading-box">
+      <div class="spinner"></div>
+      <p>جارٍ تحميل موسوعة علوم الآلة وأصول الفهم الشرعي...</p>
+    </div>
+
+    <!-- VIEW 1: Overview -->
+    <section id="view-overview" class="view-section active" hidden>
+      <div class="hero-card">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="hero-content">
+          <span class="hero-kicker">✦ منهج أهل السنة والجماعة — علوم الآلة وأدوات الاستنباط</span>
+          <h2>مفاتيح الفهم الصحيح للكتاب والسنة</h2>
+          <p class="hero-desc">
+            مساحة علمية تفاعلية هادئة تجمع بين أصول الفقه، والقواعد الفقهية ومقاصد الشريعة، وعلوم اللغة العربية الخادمة للنص؛ لتحويل القواعد النظرية إلى ملكة استنباط وفهم دقيق.
+          </p>
+          <div class="hero-cta">
+            <button type="button" class="btn btn-primary" data-view="lab">⚖️ مختبر الاستنباط</button>
+            <button type="button" class="btn btn-soft-gold" data-view="maxims">🏛️ القواعد والمقاصد</button>
+            <button type="button" class="btn btn-outline" data-view="linguistics">✒️ كاشف الفروق اللغوية</button>
+          </div>
+        </div>
+        <div class="hero-stats" id="heroStats"></div>
+      </div>
+
+      <div class="section-head">
+        <div>
+          <h3>المحاور الأربعة لعلوم الآلة</h3>
+          <p>بطاقات هادئة مرمّزة بالألوان لتصفّح أصول الفقه والقواعد الفقهية ومقاصد الشريعة وعلوم اللغة العربية.</p>
+        </div>
+      </div>
+      <div class="pillars-overview-grid" id="overviewPillarsGrid"></div>
+
+      <div class="section-head">
+        <div>
+          <h3>المختبرات والوحدات التفاعلية الذكية</h3>
+          <p>تطبيق عملي مباشر يربط النحو والبلاغة بالقاعدة الأصولية والحكم الفقهي والمقصد الشرعي.</p>
+        </div>
+      </div>
+      <div class="features-grid">
+        <button type="button" class="feature-card card-sage" data-view="lab">
+          <span class="feature-badge">تطبيق خطوة بخطوة</span>
+          <span class="feature-emoji" aria-hidden="true">⚖️</span>
+          <h4>مختبر الاستنباط ودلالات الألفاظ</h4>
+          <p>تدريب تفاعلي يأخذك من الآية أو الحديث عبر التحليل اللغوي ثم القاعدة الأصولية (الأمر، العموم، المفهوم، الجمع) وصولاً إلى الحكم الفقهي الموثّق.</p>
+        </button>
+
+        <button type="button" class="feature-card card-sand" data-view="maxims">
+          <span class="feature-badge">قواعد ومقاصد وتدريب</span>
+          <span class="feature-emoji" aria-hidden="true">🏛️</span>
+          <h4>مستكشف القواعد والفروع والمقاصد</h4>
+          <p>استعرض القواعد الفقهية الخمس الكبرى وفروعها واستثناءاتها، ومراتب المصالح والكليات الخمس، ثم اختبر مهارتك في مطابقة النوازل للقواعد.</p>
+        </button>
+
+        <button type="button" class="feature-card card-plum" data-view="linguistics">
+          <span class="feature-badge">مقارنات بصرية</span>
+          <span class="feature-emoji" aria-hidden="true">✒️</span>
+          <h4>كاشف الفروق اللغوية والمعاني النحوية</h4>
+          <p>اكتشف كيف يغيّر حرف واحد (الواو، الفاء، إلى) أو حركة إعرابية أو أسلوب بلاغي أو فرق دلالي المعنى التفسيري والحكم الشرعي.</p>
+        </button>
+      </div>
+    </section>
+
+    <!-- VIEW 2: Pillars & Lessons -->
+    <section id="view-pillars" class="view-section" hidden>
+      <div class="section-head split">
+        <div>
+          <h2>المحاور والدروس التأصيلية</h2>
+          <p>انقر على أي بطاقة لقراءة التأصيل العلمي، الشواهد من الكتاب والسنة، الضوابط المنهجية، والخطوة العملية.</p>
+        </div>
+        <div class="search-box">
+          <label for="lessonSearchInput" class="sr-only">ابحث في الدروس</label>
+          <input type="search" id="lessonSearchInput" placeholder="ابحث (الأمر، القياس، المقاصد، البلاغة...)" />
+        </div>
+      </div>
+
+      <div class="filter-pills" id="pillarFilterPills" role="tablist" aria-label="تصفية حسب المحور"></div>
+      <div class="lessons-grid" id="lessonsGrid"></div>
+    </section>
+
+    <!-- VIEW 3: Textual Deduction Lab -->
+    <section id="view-lab" class="view-section" hidden>
+      <div class="section-head split">
+        <div>
+          <h2>مختبر الاستنباط ودلالات الألفاظ</h2>
+          <p>طبّق المنهج الأصولي خطوة بخطوة: ابدأ بالتحليل اللغوي للنص، ثم طبّق القاعدة الأصولية، واكتشف الحكم الفقهي المستنبط وتوثيقه.</p>
+        </div>
+        <div class="score-pill" id="labProgressPill">الحالات المكتملة: 0 / 6</div>
+      </div>
+
+      <div class="quiz-progress-card card-sage">
+        <div class="panel-head">
+          <span id="labProgressText">أتممت 0 من 6 تدريبات استنباطية</span>
+          <button type="button" class="btn btn-outline btn-sm" id="resetLabBtn">🔄 إعادة المختبر</button>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="labProgressFill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <div class="lab-list" id="labList"></div>
+    </section>
+
+    <!-- VIEW 4: Maxim-to-Branch Matcher & Maqasid Explorer -->
+    <section id="view-maxims" class="view-section" hidden>
+      <div class="section-head split">
+        <div>
+          <h2>مستكشف القواعد الفقهية ومقاصد الشريعة</h2>
+          <p>تنقّل بين القواعد الفقهية الخمس الكبرى، ومراتب المصالح والكليات الخمس، وتمرين مطابقة الفروع للقواعد.</p>
+        </div>
+        <div class="score-pill" id="drillScorePill">مطابقة الفروع: 0 / 6</div>
+      </div>
+
+      <div class="filter-pills" id="maximsModePills" role="tablist" aria-label="أقسام المستكشف">
+        <button type="button" class="filter-pill active" data-maxims-tab="five">🏛️ القواعد الخمس الكبرى</button>
+        <button type="button" class="filter-pill" data-maxims-tab="maqasid">🧭 مراتب المصالح والكليات الخمس</button>
+        <button type="button" class="filter-pill" data-maxims-tab="drills">🎯 تمرين مطابقة الفروع</button>
+      </div>
+
+      <div id="maximsTabFive"></div>
+      <div id="maximsTabMaqasid" hidden></div>
+      <div id="maximsTabDrills" hidden></div>
+    </section>
+
+    <!-- VIEW 5: Linguistic Nuance & Particle Explorer -->
+    <section id="view-linguistics" class="view-section" hidden>
+      <div class="section-head split">
+        <div>
+          <h2>كاشف الفروق اللغوية والمعاني النحوية</h2>
+          <p>مقارنات بصرية تكشف أثر النحو والصرف والبلاغة وفقه اللغة في دقة فهم القرآن والسنة.</p>
+        </div>
+        <div class="search-box">
+          <label for="lingSearchInput" class="sr-only">ابحث في الفروق اللغوية</label>
+          <input type="search" id="lingSearchInput" placeholder="ابحث (الواو، إلى، الاستعارة، الرياح...)" />
+        </div>
+      </div>
+
+      <div class="filter-pills" id="lingFilterPills" role="tablist" aria-label="تصفية علوم اللغة">
+        <button type="button" class="filter-pill active" data-ling-cat="all">الكل</button>
+        <button type="button" class="filter-pill" data-ling-cat="nahw">النحو والصرف وحروف المعاني</button>
+        <button type="button" class="filter-pill" data-ling-cat="balaghah">البلاغة وإعجاز النظم</button>
+        <button type="button" class="filter-pill" data-ling-cat="fiqh-lughah">فقه اللغة والفروق الدلالية</button>
+      </div>
+
+      <div class="ling-grid" id="lingGrid"></div>
+    </section>
+
+    <!-- VIEW 6: Authoritative References -->
+    <section id="view-references" class="view-section" hidden>
+      <div class="section-head">
+        <div>
+          <h2>المصادر والكتب المعتمدة</h2>
+          <p>اعتمد هذا التطبيق في قواعده وأمثلته وتوثيقه على أمهات كتب أصول الفقه والقواعد والمقاصد واللغة عند أهل السنة والجماعة.</p>
+        </div>
+      </div>
+      <div class="references-grid" id="referencesGrid"></div>
+    </section>
+
+    <!-- VIEW 7: Inline Lesson Reader -->
+    <section id="view-lesson" class="view-section" hidden>
+      <div id="lessonDetailContainer"></div>
+    </section>
+  </main>
+
+  <!-- Settings & Guide Modal -->
+  <div class="modal-backdrop" id="settingsModal" hidden role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle">
+    <div class="modal-card modal-compact">
+      <button type="button" class="modal-close" id="closeSettingsModalBtn" aria-label="إغلاق">✕</button>
+      <h3 id="settingsModalTitle">⚙️ الإعدادات ودليل الاستخدام</h3>
+      <div class="settings-block">
+        <h4>المظهر وحجم الخط</h4>
+        <div class="settings-row">
+          <span>وضع الألوان الهادئ</span>
+          <button type="button" class="btn btn-outline btn-sm" id="modalThemeToggleBtn">تبديل الوضع الليلي / النهاري</button>
+        </div>
+        <div class="settings-row">
+          <span>حجم الخط للقراءة المريحة</span>
+          <div class="font-size-group">
+            <button type="button" class="btn btn-outline btn-sm" data-font="normal">عادي</button>
+            <button type="button" class="btn btn-outline btn-sm" data-font="large">كبير</button>
+          </div>
+        </div>
+      </div>
+      <div class="settings-block">
+        <h4>تثبيت التطبيق على الشاشة الرئيسية (PWA)</h4>
+        <p class="muted-text">
+          يعمل التطبيق دون إنترنت بعد الزيارة الأولى. للتثبيت على الجوال: من متصفح Safari اختر «مشاركة ← إضافة إلى الشاشة الرئيسية»، أو من Chrome اختر «تثبيت التطبيق».
+        </p>
+        <button type="button" class="btn btn-primary btn-sm" id="installPwaBtn" hidden>📲 تثبيت التطبيق الآن</button>
+      </div>
+      <div class="settings-block">
+        <h4>إدارة بياناتك المحلية</h4>
+        <p class="muted-text">جميع الدروس المكتملة ونتائج مختبر الاستنباط ومطابقة القواعد محفوظة داخل متصفحك فقط ولا تُرسل لأي خادم خارجي.</p>
+        <button type="button" class="btn btn-danger-soft btn-sm" id="resetProgressBtn">إعادة ضبط التقدم المحلي</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gentle Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <footer class="app-footer">
+    <div class="container footer-inner">
+      <p>علوم الآلة وأصول الفهم الشرعي — منهج أهل السنة والجماعة • <strong>anubisland</strong></p>
+      <p class="footer-sub">تطبيق ويب تقدمي (PWA) هادئ ومفتوح للتعلم الذاتي في أصول الفقه والقواعد والمقاصد وعلوم اللغة العربية</p>
+    </div>
+  </footer>
+
+  <!-- Fixed Bottom Islamic Navigation Bar (Cohesive Emerald & Gold Gradient) -->
+  <nav class="islamic-nav" aria-label="التنقل الرئيسي">
+    <div class="islamic-nav-inner">
+      <button type="button" class="nav-tab active" data-view="overview">
+        <span class="tab-icon" aria-hidden="true">🏡</span>
+        <span>الرئيسية</span>
+      </button>
+      <button type="button" class="nav-tab" data-view="pillars">
+        <span class="tab-icon" aria-hidden="true">📚</span>
+        <span>المحاور</span>
+      </button>
+      <button type="button" class="nav-tab" data-view="lab">
+        <span class="tab-icon" aria-hidden="true">⚖️</span>
+        <span>الاستنباط</span>
+      </button>
+      <button type="button" class="nav-tab" data-view="maxims">
+        <span class="tab-icon" aria-hidden="true">🏛️</span>
+        <span>القواعد</span>
+      </button>
+      <button type="button" class="nav-tab" data-view="linguistics">
+        <span class="tab-icon" aria-hidden="true">✒️</span>
+        <span>اللغة</span>
+      </button>
+      <button type="button" class="nav-tab" data-view="references">
+        <span class="tab-icon" aria-hidden="true">📖</span>
+        <span>المصادر</span>
+      </button>
+    </div>
+  </nav>
+
+  <script src="./js/app.js?v=1.0.1"></script>
+</body>
+</html>
